@@ -21,4 +21,4 @@ print(f"Meu nome é {nome} e tenho {idade} anos de idade.")
 #aprendendo a receber entradas do usuário
 nome = input("Qual é o seu nome? ")
 idade = int(input("Qual é a sua idade? "))
-print(f"Olá, {nome}! Você tem {idade} anos.")
+print(f"Olá, {nome}! Você tem {idade} anos de idade.")
