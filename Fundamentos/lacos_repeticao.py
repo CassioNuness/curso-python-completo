@@ -3,9 +3,8 @@
 for i in range(5):
     print(i)
 
-#O for e ultilizado quando eu sei a quantidade de vewzes que quero repetir o bloco de código.
+#O laço for é utilizado principalmente quando sabemos a quantidade de repetições ou queremos percorrer uma sequência de elementos.
 
-#O while é utilizado quando eu não sei a quantidade de vezes que quero repetir o bloco de código.
 
 senha = ''
 while senha != '12345':
@@ -14,3 +13,5 @@ while senha != '12345':
         print('Senha incorreta! Tente novamente.')
     else:
         print('Senha correta! Acesso liberado.')
+
+#O laço while é utilizado quando queremos repetir um bloco de código enquanto determinada condição for verdadeira.
