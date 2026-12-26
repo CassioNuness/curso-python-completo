@@ -1,9 +1,9 @@
 velocidade = 120
 
 if velocidade > 110:
-    print('Acima da velocidade Permitida')
-    print('Favor Reduzir a velocidade')
+    print('Acima da velocidade permitida')
+    print('Favor reduzir a velocidade')
 elif velocidade < 60:
-    print('Favor digirir acima de 80Km/h')
+    print('Favor dirigir a pelo menos 60 km/h')
 else:
-    print('velocidade permitida')
+    print('Velocidade permitida')
