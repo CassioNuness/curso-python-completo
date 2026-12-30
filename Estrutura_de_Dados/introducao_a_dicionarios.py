@@ -18,3 +18,12 @@ print(f'Nome: {aluno["nome"]}')
 print(f'Idade: {aluno["idade"]}')
 print(f'Nota final: {aluno["nota_final"]}')
 print(f'Aprovação: {aluno["aprovação"]}')
+
+# Adicionando uma nova chave e seu valor ao dicionário
+aluno.update({'endereco': 'Rua A'})
+
+# Buscando um valor pela chave, sem gerar erro caso não exista
+print(aluno.get('endereco', 'Não existe'))
+
+# Exibindo o dicionário atualizado
+print(aluno)
