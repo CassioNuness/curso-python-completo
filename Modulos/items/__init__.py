@@ -1,0 +1,1 @@
+# Identifica a pasta items como um pacote Python
